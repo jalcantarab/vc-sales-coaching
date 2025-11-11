@@ -1,0 +1,5 @@
+{
+  "name": "Sales Call Coaching AI",
+  "description": "An AI-powered platform to analyze sales call recordings. It provides a diarized transcript, sentiment analysis graph, and a coaching card with actionable feedback to help sales professionals improve their performance.",
+  "requestFramePermissions": []
+}
